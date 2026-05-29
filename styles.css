@@ -1,0 +1,213 @@
+/* --- CONFIGURACIÓN GENERAL (Estilo Japandi/Minimalista) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #334155;
+    overflow-x: hidden;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL FIJA --- */
+.sidebar {
+    width: 260px;
+    background-color: #0f172a; /* Azul marino profundo */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    position: fixed;
+    height: 100vh;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.05);
+    z-index: 100;
+}
+
+
+.sidebar-header .sidebar-logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain; /* Evita que la imagen se distorsione */
+    border-radius: 8px;  /* Le da un acabado suave en las esquinas */
+    background-color: #ffffff; /* Fondo blanco por si tu imagen tiene fondo transparente */
+    padding: 4px;
+}
+
+
+.logo-icon {
+    font-size: 1.5rem;
+    color: #38bdf8;
+}
+
+.sidebar-header h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex-grow: 1;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #94a3b8;
+    text-decoration: none;
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.menu-item i {
+    font-size: 1.1rem;
+    width: 20px;
+}
+
+.menu-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #f8fafc;
+}
+
+.menu-item.active {
+    background-color: #3b82f6; /* Azul resaltado */
+    color: #ffffff;
+}
+
+.sidebar-footer {
+    font-size: 0.8rem;
+    color: #475569;
+    text-align: center;
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+.main-content {
+    margin-left: 260px; /* Espacio para que no se encime con la barra */
+    flex-grow: 1;
+    padding: 3rem 4rem;
+    max-width: 1200px;
+}
+
+/* --- SECCIÓN HERO DE BIENVENIDA --- */
+.hero-section {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 3.5rem 3rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
+}
+
+.hero-text h2 {
+    font-size: 2rem;
+    color: #0f172a;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.hero-text .subtitle {
+    font-size: 1.1rem;
+    color: #64748b;
+    max-width: 700px;
+    line-height: 1.6;
+    margin-bottom: 1.75rem;
+}
+
+.primary-btn {
+    background-color: #0f172a;
+    color: #ffffff;
+    border: none;
+    padding: 0.85rem 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.2s ease;
+}
+
+.primary-btn:hover {
+    background-color: #3b82f6;
+    transform: translateY(-1px);
+}
+
+/* --- SECCIÓN DE OFERTAS --- */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+    color: #0f172a;
+}
+
+.section-title h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.tag-icon {
+    color: #3b82f6;
+}
+
+/* Cuadrícula de las ofertas */
+.offer-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.offer-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+}
+
+.offer-icon-container {
+    width: 60px;
+    height: 60px;
+    background-color: #f1f5f9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3b82f6;
+    font-size: 1.5rem;
+}
+
+.offer-info h4 {
+    font-size: 1rem;
+    color: #1e293b;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.offer-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+}
